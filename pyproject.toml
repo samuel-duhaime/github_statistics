@@ -1,0 +1,19 @@
+ [tool.poetry]
+ name = "github-statistics"
+ version = "0.1.0"
+ description = "Scripts and tools to analyze GitHub repository statistics."
+ readme = "README.md"
+ authors = ["Samuel Duhaime-Morissette <samuel@duhaime-morissette.com>"]
+ license = "MIT"
+ repository = "https://github.com/samuelduhaime/github-statistics"
+ homepage = "https://github.com/samuelduhaime/github-statistics"
+ documentation = "https://github.com/samuelduhaime/github-statistics/blob/main/README.md"
+ keywords = ["github", "statistics", "analysis"]
+
+ [tool.poetry.dependencies]
+ python = ">=3.10,<4.0"
+ python-dotenv = "^1.0.0"
+
+ [build-system]
+ requires = ["poetry-core"]
+ build-backend = "poetry.core.masonry.api"
